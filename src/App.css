@@ -1,0 +1,22 @@
+body {
+  background-color: #f5f6fa;
+  font-family: "Poppins", sans-serif;
+}
+
+.main-container {
+  padding: 20px;
+}
+
+.table th,
+.table td {
+  vertical-align: middle;
+}
+
+.card {
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
